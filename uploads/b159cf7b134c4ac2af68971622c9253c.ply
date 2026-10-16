@@ -1,0 +1,19 @@
+ply
+format ascii 1.0
+comment PointForge3D sample point cloud (cube corners)
+element vertex 8
+property float x
+property float y
+property float z
+property uchar red
+property uchar green
+property uchar blue
+end_header
+-1 -1 -1 255 80 80
+1 -1 -1 80 255 80
+1 1 -1 80 80 255
+-1 1 -1 255 255 80
+-1 -1 1 255 80 255
+1 -1 1 80 255 255
+1 1 1 255 255 255
+-1 1 1 180 180 255
