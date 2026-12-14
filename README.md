@@ -16,7 +16,7 @@ A local web application for loading PLY point clouds/meshes, inspecting geometry
 - A modern WebGL-capable browser
 
 ## Run on Windows
-Open a terminal in the **PointForge3D** root folder:
+Project execution : First Open a terminal in the **PointForge3D** root folder:
 
 ```powershell
 py -m venv .venv
