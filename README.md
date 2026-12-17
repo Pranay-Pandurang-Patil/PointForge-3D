@@ -12,8 +12,6 @@ A local web application for loading PLY point clouds/meshes, inspecting geometry
 
 ## Requirements
 - Python 3.10 or newer
-- Internet connection for the Three.js browser modules from jsDelivr on first page load
-- A modern WebGL-capable browser
 
 ## Run on Windows
 Project execution : First Open a terminal in the **PointForge3D** root folder:
